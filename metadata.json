@@ -1,0 +1,6 @@
+{
+  "name": "MEDIATRIX",
+  "description": "Intelligent Medical Data Analysis Platform — an interactive Linear Algebra Engineering workbench powered by a real Python mathematical computation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
